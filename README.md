@@ -6,9 +6,9 @@
 ![Version v2](https://img.shields.io/badge/API-v2-green)
 
 > 99 Nama-nama Allah yang indah dengan terjemahan, makna, faedah, dan referensinya.  
-> Disusun oleh **WNR Code** — versi publik API: [`v1.quran.wnr.app`](https://v1.quran.wnr.app)
+> Disusun oleh **WNR Code** — versi publik API: [`v1.quran.cgs.my.id`](https://v1.quran.cgs.my.id)
 
-📘 **Dokumen Lengkap API Publik:** [https://v1.quran.wnr.app/docs](https://v1.quran.wnr.app/docs)
+📘 **Dokumen Lengkap API Publik:** [https://v1.quran.cgs.my.id/docs](https://v1.quran.cgs.my.id/docs)
 
 ---
 
@@ -49,7 +49,7 @@ Proyek ini tersedia dalam **dua versi data JSON**, disesuaikan untuk kebutuhan r
 Gunakan API ini jika ingin mengakses data Asmaul Husna dengan parameter dan pencarian.
 
 ```bash
-https://v1.quran.wnr.app/api/asmaulhusna
+https://v1.quran.cgs.my.id/api/asmaulhusna
 ```
 ### 🔹// V1 - Simple version
 ```bash
@@ -87,7 +87,7 @@ GET /api/asmaulhusna/random → /api/asmaulhusna/v1/random
 GET /api/asmaul-husna/random → /api/asmaulhusna/v1/random
 ```
 
-🧭 **Dokumentasi Lengkap:** [https://v1.quran.wnr.app/docs](https://v1.quran.wnr.app/docs)
+🧭 **Dokumentasi Lengkap:** [https://v1.quran.cgs.my.id/docs](https://v1.quran.cgs.my.id/docs)
 
 ---
 
@@ -224,8 +224,8 @@ Kalau kamu menemukan kesalahan atau ingin menambah fitur baru:
 
 * **Data Source:** WNR Code  
 * **Generator:** GPT AI  
-* **API Host:** [v1.quran.wnr.app](https://v1.quran.wnr.app)  
-* **Dokumentasi Publik:** [v1.quran.wnr.app/docs](https://v1.quran.wnr.app/docs)  
+* **API Host:** [v1.quran.cgs.my.id](https://v1.quran.cgs.my.id)
+* **Dokumentasi Publik:** [v1.quran.cgs.my.id/docs](https://v1.quran.cgs.my.id/docs)
 * **Kontributor:** Komunitas Pengembang Muslim 🌙  
 
 ---
